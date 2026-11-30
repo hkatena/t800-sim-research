@@ -4,7 +4,7 @@ This guide is for the colleague with the physical **Pico VR headset & controller
 
 ## 1. Architecture Overview
 1. **Pico Hardware Streamer** (Headset + L/R Controllers, 60–90 Hz) -> sends 6-DoF poses over **UDP:9001** (JSON).
-2. **SONIC Retargeting Bridge** (`sonic_retarget_bridge.py`) -> maps 6-DoF head/hand poses to T800 joint targets with joint-limit clamping & EMA smoothing, and forwards commands over **UDP:9002**.
+2. **SONIC Retargeting Bridge** (`pose_retarget_bridge.py`) -> maps 6-DoF head/hand poses to T800 joint targets with joint-limit clamping & EMA smoothing, and forwards commands over **UDP:9002**.
 3. **T800 Simulation Receiver** (`run_t800_mujoco.py` or `mock_t800_sim_receiver.py`) -> applies joint targets to the T800 MuJoCo model in real time.
 
 ## 2. Workstation Prerequisites
@@ -26,7 +26,7 @@ Expected: ~110–120 frames sent/received at ~60 Hz with < 2 ms local latency.
 2. Ensure firewall allows **UDP 9001** inbound on the workstation.
 3. On the workstation, start the SONIC retargeting bridge:
    ```bash
-   python3 sonic_retarget_bridge.py --in-host 0.0.0.0 --in-port 9001 --out-host 127.0.0.1 --out-port 9002 --duration 3600
+   python3 pose_retarget_bridge.py --in-host 0.0.0.0 --in-port 9001 --out-host 127.0.0.1 --out-port 9002 --duration 3600
    ```
 4. On the Pico streamer app (e.g., XRoboToolkit / OpenXR / WebXR streamer), set the target IP to `<WORKSTATION_IP>` and port `9001`, matching the JSON schema in `mock_pico_streamer.py`:
    - `head.pos` / `head.quat`
@@ -42,5 +42,5 @@ Expected: ~110–120 frames sent/received at ~60 Hz with < 2 ms local latency.
 
 ## 6. Calibration & Safety Checklist
 - **T-Pose / Neutral Check:** Stand in a neutral pose before enabling actuator control so initial shoulder/elbow offsets match.
-- **Joint Limits:** `sonic_retarget_bridge.py` clamps all upper-body joints to safe T800 limits (`JOINT_LIMITS`).
+- **Joint Limits:** `pose_retarget_bridge.py` clamps all upper-body joints to safe T800 limits (`JOINT_LIMITS`).
 - **Latency:** Keep end-to-end latency under **20 ms** on LAN; if jittery, increase EMA smoothing (`alpha` in `retarget_pico_to_t800`, lower = smoother).

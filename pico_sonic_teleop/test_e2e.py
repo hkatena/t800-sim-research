@@ -12,7 +12,7 @@ ROOT = Path(__file__).parent
 
 def main():
     rx = subprocess.Popen([sys.executable, str(ROOT / "mock_t800_sim_receiver.py"), "--duration", "3.0"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
-    bridge = subprocess.Popen([sys.executable, str(ROOT / "sonic_retarget_bridge.py"), "--duration", "3.0"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+    bridge = subprocess.Popen([sys.executable, str(ROOT / "pose_retarget_bridge.py"), "--duration", "3.0"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     time.sleep(0.2)
     tx = subprocess.Popen([sys.executable, str(ROOT / "mock_pico_streamer.py"), "--duration", "2.0", "--hz", "60"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
 
