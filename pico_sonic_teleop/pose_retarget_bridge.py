@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-SONIC Retargeting & Control Bridge
+Upper-Body Kinematic Pose Retargeting Bridge (NOT NVIDIA SONIC)
 Receives Pico 6-DoF tracking packets (UDP:9001), retargets to T800 upper-body
 joint targets with joint-limit clamping & EMA smoothing, and forwards to T800 sim (UDP:9002).
 """
@@ -54,7 +54,7 @@ def main():
     parser.add_argument("--in-port", type=int, default=9001)
     parser.add_argument("--out-host", default="127.0.0.1")
     parser.add_argument("--out-port", type=int, default=9002)
-    parser.add_argument("--duration", type=float, default=3.5)
+    parser.add_argument("--duration", type=float, default=40.0)
     args = parser.parse_args()
 
     in_sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -83,7 +83,7 @@ def main():
         out_sock.sendto(json.dumps(cmd).encode("utf-8"), (args.out_host, args.out_port))
         count += 1
 
-    print(f"[sonic_retarget_bridge] Retargeted and forwarded {count} commands")
+    print(f"[pose_retarget_bridge] Retargeted and forwarded {count} commands")
 
 
 if __name__ == "__main__":
