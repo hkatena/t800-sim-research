@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 End-to-End Pipeline Test:
-  mock_pico_streamer -> sonic_retarget_bridge -> mock_t800_sim_receiver
+  mock_pico_streamer -> pose_retarget_bridge -> mock_t800_sim_receiver
 """
 import subprocess
 import sys
