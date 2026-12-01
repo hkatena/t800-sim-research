@@ -19,3 +19,6 @@ MUJOCO_GL=egl python3 mujoco_motion/run_t800_mujoco.py --xml /tmp/GMR/assets/eng
 python3 pico_sonic_teleop/pose_retarget_bridge.py --duration 40 &
 python3 pico_sonic_teleop/mock_pico_streamer.py --duration 35
 ```
+
+## Policy Evaluation
+- `policy_eval/`: Hands-on evaluation of EngineAI's open-source T800 controllers in MuJoCo (SDK walk + dance tracking, `rl_lab` AMP + tracking ONNX, GMR retargeting). See [`policy_eval/README.md`](policy_eval/README.md) and the [Notion writeup](https://app.notion.com/p/425166f8dc788108a296e8c75987f2c7) ("Hands-on evaluation in MuJoCo (Dec 1, 2026)" inside the "Open source models & frameworks" toggle).

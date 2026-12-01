@@ -1,0 +1,20 @@
+{
+ "variant": "sdk_mnn",
+ "init": "ref",
+ "ref_frames": 1024,
+ "ref_seconds": 20.48,
+ "control_hz": 50.0,
+ "fell_at_s": null,
+ "time_upright_s": 20.48,
+ "joint_rmse_rad_mean": 0.10911326784759667,
+ "joint_rmse_rad_p95": 0.172972507070486,
+ "anchor_ori_err_deg_mean": 3.185994533370312,
+ "anchor_ori_err_deg_max": 10.984831735838927,
+ "base_height_err_m_mean": 0.01764817668147499,
+ "base_xy_drift_m_final": 0.44749626947920745,
+ "base_xy_drift_m_max": 0.470327166310134,
+ "inference_ms_mean": 0.2508853564338054,
+ "inference_ms_p99": 0.5113505302051634,
+ "loop_ms_mean_excl_render": 0.8656458046889526,
+ "realtime_factor_excl_render": 23.1041378490669
+}

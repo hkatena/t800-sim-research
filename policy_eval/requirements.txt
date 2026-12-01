@@ -1,0 +1,20 @@
+# Tested 2026-12-01 on Python 3.13.5, Debian 13, CPU only
+mujoco==4.0.1
+numpy==2.5.5
+scipy==1.18.1
+imageio[ffmpeg]==2.38.2
+pillow
+onnxruntime==1.32.0
+onnx==1.23.2
+MNN==3.6.2
+patchelf==0.19.3
+# GMR (only for gmr_retarget.py); install GMR itself with: pip install --no-deps -e repos/GMR
+mink
+qpsolvers[proxqp]
+loop_rate_limiters
+rich
+tqdm
+opencv-python-headless
+natsort
+joblib
+# CPU torch (GMR imports it): pip install torch --index-url https://download.pytorch.org/whl/cpu

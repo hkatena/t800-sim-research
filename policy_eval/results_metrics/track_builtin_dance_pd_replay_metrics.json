@@ -1,0 +1,22 @@
+{
+ "variant": "rllab_onnx",
+ "mode": "pd_replay",
+ "ref": "builtin",
+ "init": "ref",
+ "ref_frames": 1054,
+ "ref_seconds": 21.080000000000002,
+ "control_hz": 50.0,
+ "fell_at_s": 1.5,
+ "time_upright_s": 1.5,
+ "joint_rmse_rad_mean": 0.29114712508265495,
+ "joint_rmse_rad_p95": 0.4638535490843791,
+ "anchor_ori_err_deg_mean": 103.42414849665084,
+ "anchor_ori_err_deg_max": 137.19613136349076,
+ "base_height_err_m_mean": 0.7245381457830237,
+ "base_xy_drift_m_final": 1.4550834911482993,
+ "base_xy_drift_m_max": 1.697456606838004,
+ "inference_ms_mean": 0.03969170304627978,
+ "inference_ms_p99": 0.05755660989962053,
+ "loop_ms_mean_excl_render": 0.4412437675693454,
+ "realtime_factor_excl_render": 45.326419249325305
+}

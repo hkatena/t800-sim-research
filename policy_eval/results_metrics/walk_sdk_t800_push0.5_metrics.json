@@ -1,0 +1,21 @@
+{
+ "policy": "engineai_robotics_native_sdk/assets/config/t800/rl_walking_example/policy/t800_260618_165257_30000.mnn",
+ "sim_seconds": 20.0,
+ "control_hz": 100.0,
+ "fell_at_s": null,
+ "time_upright_s": 20.0,
+ "mean_vx_stand_0_3s": -0.030137155578530396,
+ "mean_vx_cmd_window_7_11s": 0.39577352807749905,
+ "cmd_vx_at_11s": 0.5,
+ "mean_wz_turn_12_15s": 0.4426454998107173,
+ "mean_vx_turn_12_15s": 0.397535393059405,
+ "mean_vx_stop_18_20s": 0.01747219448927169,
+ "base_z_mean": 1.0125875789486067,
+ "base_z_min": 0.9942356523046306,
+ "distance_xy_m": 4.0430752364990274,
+ "inference_ms_mean": 0.1682227815067563,
+ "inference_ms_p99": 0.457966780395509,
+ "loop_ms_mean_excl_render": 0.45024923049913923,
+ "realtime_factor_excl_render": 22.209921356032428,
+ "push": 0.5
+}

@@ -1,0 +1,22 @@
+{
+ "variant": "rllab_onnx",
+ "mode": "pd_replay",
+ "ref": "results/gmr_walk1_ref50.npz",
+ "init": "ref",
+ "ref_frames": 999,
+ "ref_seconds": 19.98,
+ "control_hz": 50.0,
+ "fell_at_s": 1.7,
+ "time_upright_s": 1.7,
+ "joint_rmse_rad_mean": 0.19834154161050363,
+ "joint_rmse_rad_p95": 0.24323327246010448,
+ "anchor_ori_err_deg_mean": 115.89714938981975,
+ "anchor_ori_err_deg_max": 179.57490124170224,
+ "base_height_err_m_mean": 0.7894500774032007,
+ "base_xy_drift_m_final": 6.119693064015112,
+ "base_xy_drift_m_max": 6.891705734651046,
+ "inference_ms_mean": 0.13645079079933847,
+ "inference_ms_p99": 0.2556335398185183,
+ "loop_ms_mean_excl_render": 0.778757690697732,
+ "realtime_factor_excl_render": 25.681929358644144
+}

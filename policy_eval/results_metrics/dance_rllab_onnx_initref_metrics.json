@@ -1,0 +1,20 @@
+{
+ "variant": "rllab_onnx",
+ "init": "ref",
+ "ref_frames": 1054,
+ "ref_seconds": 21.080000000000002,
+ "control_hz": 50.0,
+ "fell_at_s": null,
+ "time_upright_s": 21.080000000000002,
+ "joint_rmse_rad_mean": 0.10607017777255946,
+ "joint_rmse_rad_p95": 0.15501920150045562,
+ "anchor_ori_err_deg_mean": 3.242802120417748,
+ "anchor_ori_err_deg_max": 11.756329050705125,
+ "base_height_err_m_mean": 0.018186249562979893,
+ "base_xy_drift_m_final": 0.3311595684030125,
+ "base_xy_drift_m_max": 0.3311595684030125,
+ "inference_ms_mean": 0.15209740228267618,
+ "inference_ms_p99": 0.27800827930150274,
+ "loop_ms_mean_excl_render": 0.746774959219972,
+ "realtime_factor_excl_render": 26.781829991849992
+}
