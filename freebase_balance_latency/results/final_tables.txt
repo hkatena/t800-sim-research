@@ -1,0 +1,498 @@
+=== final_exp1_grid
+neutral       policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.261 max=0.661 hospd=0.01
+neutral       naive_override           fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.43 drift=0.02 yaw=1 mae=0.045 max=0.136 hospd=17.6
+neutral       override_engage          fell=-     kept=True  zmin=1.012 pit=0.07 rol=0.17 drift=0.01 yaw=1 mae=0.045 max=0.078 hospd=1.17
+neutral       override_ratelimit       fell=-     kept=True  zmin=1.011 pit=0.22 rol=0.25 drift=0.02 yaw=1 mae=0.046 max=0.111 hospd=4.83
+neutral       blend_50                 fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.260 max=0.655 hospd=0.17
+neutral       override_lowgain         fell=-     kept=True  zmin=1.011 pit=0.29 rol=0.45 drift=0.02 yaw=1 mae=0.079 max=0.171 hospd=11.7
+neutral       resolved                 fell=-     kept=True  zmin=1.012 pit=0.07 rol=0.17 drift=0.01 yaw=1 mae=0.045 max=0.078 hospd=1.17
+neutral       resolved_obs_policy_arms fell=-     kept=True  zmin=1.012 pit=0.23 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.076 hospd=1.10
+neutral       recommended              fell=-     kept=True  zmin=1.012 pit=0.23 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.076 hospd=1.10
+repo_mock     policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.326 max=0.957 hospd=0.01
+repo_mock     naive_override           fell=-     kept=True  zmin=1.008 pit=0.78 rol=0.58 drift=0.09 yaw=3 mae=0.049 max=0.151 hospd=22.9
+repo_mock     override_engage          fell=-     kept=True  zmin=1.008 pit=0.61 rol=0.44 drift=0.09 yaw=2 mae=0.048 max=0.110 hospd=1.56
+repo_mock     override_ratelimit       fell=-     kept=True  zmin=1.008 pit=0.68 rol=0.41 drift=0.09 yaw=2 mae=0.049 max=0.136 hospd=4.88
+repo_mock     blend_50                 fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.323 max=0.950 hospd=0.24
+repo_mock     override_lowgain         fell=-     kept=True  zmin=1.010 pit=0.49 rol=0.43 drift=0.06 yaw=2 mae=0.086 max=0.263 hospd=15.2
+repo_mock     resolved                 fell=-     kept=True  zmin=1.008 pit=0.61 rol=0.44 drift=0.09 yaw=2 mae=0.048 max=0.110 hospd=1.56
+repo_mock     resolved_obs_policy_arms fell=-     kept=True  zmin=1.011 pit=0.37 rol=0.20 drift=0.06 yaw=2 mae=0.048 max=0.107 hospd=1.48
+repo_mock     recommended              fell=-     kept=True  zmin=1.011 pit=0.37 rol=0.20 drift=0.06 yaw=2 mae=0.048 max=0.107 hospd=1.48
+gentle        policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.261 max=0.818 hospd=0.01
+gentle        naive_override           fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.43 drift=0.03 yaw=1 mae=0.045 max=0.144 hospd=17.6
+gentle        override_engage          fell=-     kept=True  zmin=1.011 pit=0.13 rol=0.17 drift=0.02 yaw=1 mae=0.045 max=0.089 hospd=1.18
+gentle        override_ratelimit       fell=-     kept=True  zmin=1.011 pit=0.22 rol=0.25 drift=0.03 yaw=1 mae=0.046 max=0.122 hospd=4.83
+gentle        blend_50                 fell=-     kept=True  zmin=1.012 pit=0.14 rol=0.14 drift=0.02 yaw=2 mae=0.260 max=0.811 hospd=0.17
+gentle        override_lowgain         fell=-     kept=True  zmin=1.011 pit=0.29 rol=0.46 drift=0.02 yaw=1 mae=0.079 max=0.188 hospd=11.7
+gentle        resolved                 fell=-     kept=True  zmin=1.011 pit=0.13 rol=0.17 drift=0.02 yaw=1 mae=0.045 max=0.089 hospd=1.18
+gentle        resolved_obs_policy_arms fell=-     kept=True  zmin=1.012 pit=0.25 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.086 hospd=1.10
+gentle        recommended              fell=-     kept=True  zmin=1.012 pit=0.25 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.086 hospd=1.10
+moderate_asym policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.312 max=0.957 hospd=0.01
+moderate_asym naive_override           fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.44 drift=0.03 yaw=2 mae=0.040 max=0.150 hospd=17.6
+moderate_asym override_engage          fell=-     kept=True  zmin=1.011 pit=0.19 rol=0.42 drift=0.03 yaw=2 mae=0.040 max=0.099 hospd=1.18
+moderate_asym override_ratelimit       fell=-     kept=True  zmin=1.011 pit=0.20 rol=0.44 drift=0.03 yaw=2 mae=0.040 max=0.118 hospd=4.86
+moderate_asym blend_50                 fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.310 max=0.949 hospd=0.17
+moderate_asym override_lowgain         fell=-     kept=True  zmin=1.011 pit=0.29 rol=0.45 drift=0.02 yaw=2 mae=0.071 max=0.190 hospd=11.7
+moderate_asym resolved                 fell=-     kept=True  zmin=1.011 pit=0.19 rol=0.42 drift=0.03 yaw=2 mae=0.040 max=0.099 hospd=1.18
+moderate_asym resolved_obs_policy_arms fell=-     kept=True  zmin=1.011 pit=0.17 rol=0.17 drift=0.02 yaw=3 mae=0.038 max=0.096 hospd=1.13
+moderate_asym recommended              fell=-     kept=True  zmin=1.011 pit=0.17 rol=0.17 drift=0.02 yaw=3 mae=0.038 max=0.096 hospd=1.13
+punch_alt     policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.01
+punch_alt     naive_override           fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.54 drift=0.03 yaw=5 mae=0.062 max=0.229 hospd=17.7
+punch_alt     override_engage          fell=-     kept=True  zmin=1.011 pit=0.27 rol=0.60 drift=0.02 yaw=5 mae=0.061 max=0.226 hospd=4.52
+punch_alt     override_ratelimit       fell=-     kept=True  zmin=1.011 pit=0.26 rol=0.51 drift=0.02 yaw=5 mae=0.060 max=0.245 hospd=4.83
+punch_alt     blend_50                 fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.353 max=1.132 hospd=0.17
+punch_alt     override_lowgain         fell=-     kept=True  zmin=1.011 pit=0.52 rol=0.58 drift=0.03 yaw=3 mae=0.115 max=0.386 hospd=11.8
+punch_alt     resolved                 fell=-     kept=True  zmin=1.011 pit=0.27 rol=0.60 drift=0.02 yaw=5 mae=0.063 max=0.218 hospd=4.51
+punch_alt     resolved_obs_policy_arms fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.35 drift=0.02 yaw=4 mae=0.063 max=0.218 hospd=4.43
+punch_alt     recommended              fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.35 drift=0.02 yaw=4 mae=0.063 max=0.218 hospd=4.43
+punch_sym     policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.358 max=1.149 hospd=0.01
+punch_sym     naive_override           fell=-     kept=True  zmin=1.009 pit=0.44 rol=0.44 drift=0.05 yaw=4 mae=0.082 max=0.271 hospd=17.7
+punch_sym     override_engage          fell=-     kept=True  zmin=1.009 pit=0.40 rol=0.38 drift=0.05 yaw=4 mae=0.083 max=0.280 hospd=5.93
+punch_sym     override_ratelimit       fell=-     kept=True  zmin=1.009 pit=0.41 rol=0.29 drift=0.05 yaw=4 mae=0.078 max=0.260 hospd=5.24
+punch_sym     blend_50                 fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.355 max=1.138 hospd=0.17
+punch_sym     override_lowgain         fell=-     kept=True  zmin=1.010 pit=0.47 rol=0.47 drift=0.04 yaw=3 mae=0.091 max=0.312 hospd=11.8
+punch_sym     resolved                 fell=-     kept=True  zmin=1.009 pit=0.40 rol=0.39 drift=0.05 yaw=4 mae=0.082 max=0.280 hospd=5.86
+punch_sym     resolved_obs_policy_arms fell=-     kept=True  zmin=1.011 pit=0.63 rol=0.21 drift=0.03 yaw=2 mae=0.081 max=0.269 hospd=5.90
+punch_sym     recommended              fell=-     kept=True  zmin=1.011 pit=0.63 rol=0.21 drift=0.03 yaw=2 mae=0.081 max=0.269 hospd=5.90
+turn_punch    policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.01
+turn_punch    naive_override           fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.57 drift=0.03 yaw=6 mae=0.066 max=0.289 hospd=17.7
+turn_punch    override_engage          fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.63 drift=0.03 yaw=6 mae=0.066 max=0.286 hospd=4.48
+turn_punch    override_ratelimit       fell=-     kept=True  zmin=1.011 pit=0.36 rol=0.56 drift=0.03 yaw=6 mae=0.065 max=0.253 hospd=4.83
+turn_punch    blend_50                 fell=-     kept=True  zmin=1.012 pit=0.14 rol=0.14 drift=0.02 yaw=2 mae=0.353 max=1.132 hospd=0.17
+turn_punch    override_lowgain         fell=-     kept=True  zmin=1.011 pit=0.61 rol=0.59 drift=0.04 yaw=4 mae=0.114 max=0.369 hospd=11.8
+turn_punch    resolved                 fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.63 drift=0.03 yaw=6 mae=0.068 max=0.301 hospd=4.47
+turn_punch    resolved_obs_policy_arms fell=-     kept=True  zmin=1.010 pit=0.72 rol=0.41 drift=0.03 yaw=5 mae=0.070 max=0.292 hospd=4.38
+turn_punch    recommended              fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.35 drift=0.02 yaw=4 mae=0.063 max=0.218 hospd=4.43
+aggr_1.0      policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.174 hospd=0.01
+aggr_1.0      naive_override           fell=-     kept=False zmin=0.887 pit=6.39 rol=8.20 drift=2.07 yaw=59 mae=0.372 max=1.888 hospd=18.9
+aggr_1.0      override_engage          fell=-     kept=False zmin=0.862 pit=3.45 rol=6.81 drift=5.71 yaw=115 mae=0.383 max=1.829 hospd=15.5
+aggr_1.0      override_ratelimit       fell=-     kept=False zmin=0.989 pit=1.99 rol=2.69 drift=2.25 yaw=42 mae=0.313 max=1.329 hospd=8.83
+aggr_1.0      blend_50                 fell=-     kept=True  zmin=1.012 pit=0.16 rol=0.14 drift=0.02 yaw=2 mae=0.354 max=1.160 hospd=0.18
+aggr_1.0      override_lowgain         fell=-     kept=False zmin=0.915 pit=2.33 rol=4.01 drift=1.32 yaw=112 mae=0.359 max=1.529 hospd=13.5
+aggr_1.0      resolved                 fell=-     kept=False zmin=0.982 pit=1.91 rol=3.48 drift=3.98 yaw=56 mae=0.315 max=1.501 hospd=11.5
+aggr_1.0      resolved_obs_policy_arms fell=-     kept=True  zmin=1.007 pit=2.54 rol=2.06 drift=0.26 yaw=54 mae=0.319 max=1.425 hospd=11.8
+aggr_1.0      recommended              fell=-     kept=True  zmin=1.012 pit=1.91 rol=1.32 drift=0.05 yaw=30 mae=0.314 max=1.334 hospd=12.1
+aggr_1.5      policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.429 max=1.431 hospd=0.01
+aggr_1.5      naive_override           fell=5.23  kept=False zmin=0.176 pit=44.89 rol=89.89 drift=1.95 yaw=124 mae=0.551 max=2.435 hospd=28.9
+aggr_1.5      override_engage          fell=6.09  kept=False zmin=0.176 pit=55.79 rol=92.19 drift=2.31 yaw=63 mae=0.502 max=2.593 hospd=25.1
+aggr_1.5      override_ratelimit       fell=-     kept=False zmin=0.660 pit=14.63 rol=16.71 drift=2.89 yaw=270 mae=0.482 max=1.829 hospd=8.83
+aggr_1.5      blend_50                 fell=-     kept=True  zmin=1.012 pit=0.16 rol=0.15 drift=0.02 yaw=2 mae=0.427 max=1.413 hospd=0.18
+aggr_1.5      override_lowgain         fell=13.05 kept=False zmin=0.077 pit=84.63 rol=89.81 drift=2.11 yaw=191 mae=0.475 max=1.973 hospd=21.6
+aggr_1.5      resolved                 fell=-     kept=False zmin=0.908 pit=5.39 rol=9.36 drift=3.15 yaw=214 mae=0.480 max=1.906 hospd=9.90
+aggr_1.5      resolved_obs_policy_arms fell=18.84 kept=False zmin=0.180 pit=82.51 rol=178.90 drift=2.13 yaw=220 mae=0.478 max=1.837 hospd=10.1
+aggr_1.5      recommended              fell=-     kept=True  zmin=1.012 pit=2.08 rol=1.44 drift=0.06 yaw=12 mae=0.451 max=1.417 hospd=10.4
+aggr_2.0      policy_only              fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.525 max=1.688 hospd=0.01
+aggr_2.0      naive_override           fell=5.23  kept=False zmin=0.227 pit=87.57 rol=170.03 drift=3.18 yaw=258 mae=0.618 max=3.287 hospd=37.5
+aggr_2.0      override_engage          fell=5.54  kept=False zmin=0.141 pit=88.70 rol=141.45 drift=2.88 yaw=215 mae=0.609 max=3.053 hospd=34.3
+aggr_2.0      override_ratelimit       fell=-     kept=False zmin=0.884 pit=6.89 rol=11.00 drift=2.93 yaw=79 mae=0.603 max=2.085 hospd=11.4
+aggr_2.0      blend_50                 fell=-     kept=True  zmin=1.012 pit=0.17 rol=0.16 drift=0.02 yaw=2 mae=0.522 max=1.666 hospd=0.25
+aggr_2.0      override_lowgain         fell=7.82  kept=False zmin=0.198 pit=23.69 rol=80.58 drift=4.49 yaw=58 mae=0.588 max=2.396 hospd=30.2
+aggr_2.0      resolved                 fell=9.57  kept=False zmin=0.093 pit=79.48 rol=129.18 drift=2.40 yaw=172 mae=0.624 max=2.143 hospd=10.5
+aggr_2.0      resolved_obs_policy_arms fell=6.42  kept=False zmin=0.247 pit=86.11 rol=176.79 drift=3.00 yaw=129 mae=0.665 max=2.428 hospd=10.5
+aggr_2.0      recommended              fell=-     kept=True  zmin=1.010 pit=1.63 rol=1.57 drift=0.08 yaw=16 mae=0.595 max=1.812 hospd=10.4
+=== final_exp1_boundary
+aggr_0.25  naive_override  fell=-     kept=True  zmin=1.011 pit=0.67 rol=0.44 drift=0.05 yaw=4 mae=0.106 max=0.447 hospd=17.7
+aggr_0.25  resolved        fell=-     kept=True  zmin=1.011 pit=0.68 rol=0.54 drift=0.05 yaw=4 mae=0.106 max=0.458 hospd=2.76
+aggr_0.25  recommended     fell=-     kept=True  zmin=1.011 pit=0.99 rol=0.47 drift=0.04 yaw=2 mae=0.106 max=0.432 hospd=2.82
+aggr_0.375 naive_override  fell=-     kept=True  zmin=1.011 pit=1.03 rol=0.67 drift=0.07 yaw=12 mae=0.151 max=0.668 hospd=17.7
+aggr_0.375 resolved        fell=-     kept=True  zmin=1.005 pit=1.29 rol=1.00 drift=0.16 yaw=10 mae=0.150 max=0.685 hospd=4.62
+aggr_0.375 recommended     fell=-     kept=True  zmin=1.011 pit=1.29 rol=0.59 drift=0.04 yaw=2 mae=0.151 max=0.637 hospd=4.75
+aggr_0.5   naive_override  fell=-     kept=False zmin=0.991 pit=1.55 rol=1.81 drift=1.24 yaw=21 mae=0.197 max=0.877 hospd=17.7
+aggr_0.5   resolved        fell=-     kept=False zmin=1.001 pit=1.41 rol=1.94 drift=0.86 yaw=19 mae=0.191 max=0.895 hospd=6.35
+aggr_0.5   recommended     fell=-     kept=True  zmin=1.011 pit=1.65 rol=1.23 drift=0.05 yaw=11 mae=0.195 max=0.817 hospd=6.56
+aggr_0.625 naive_override  fell=-     kept=False zmin=0.989 pit=2.01 rol=2.91 drift=2.49 yaw=27 mae=0.234 max=1.115 hospd=17.7
+aggr_0.625 resolved        fell=-     kept=False zmin=0.992 pit=1.52 rol=2.02 drift=2.65 yaw=23 mae=0.219 max=1.102 hospd=8.15
+aggr_0.625 recommended     fell=-     kept=True  zmin=1.011 pit=1.91 rol=1.57 drift=0.06 yaw=18 mae=0.218 max=0.984 hospd=8.42
+aggr_0.75  naive_override  fell=-     kept=False zmin=0.977 pit=2.07 rol=3.79 drift=3.30 yaw=58 mae=0.285 max=1.357 hospd=17.7
+aggr_0.75  resolved        fell=-     kept=False zmin=0.979 pit=1.75 rol=3.23 drift=3.45 yaw=33 mae=0.246 max=1.256 hospd=9.88
+aggr_0.75  recommended     fell=-     kept=True  zmin=1.012 pit=1.93 rol=1.61 drift=0.05 yaw=11 mae=0.240 max=1.114 hospd=10.3
+aggr_0.875 naive_override  fell=-     kept=False zmin=0.924 pit=4.92 rol=9.21 drift=4.06 yaw=68 mae=0.338 max=1.669 hospd=17.7
+aggr_0.875 resolved        fell=-     kept=False zmin=0.958 pit=2.51 rol=3.12 drift=5.64 yaw=24 mae=0.283 max=1.428 hospd=10.9
+aggr_0.875 recommended     fell=-     kept=True  zmin=1.012 pit=1.79 rol=1.49 drift=0.05 yaw=34 mae=0.272 max=1.263 hospd=11.4
+aggr_1.0   naive_override  fell=-     kept=False zmin=0.887 pit=6.39 rol=8.20 drift=2.07 yaw=59 mae=0.372 max=1.888 hospd=18.9
+aggr_1.0   resolved        fell=-     kept=False zmin=0.982 pit=1.91 rol=3.48 drift=3.98 yaw=56 mae=0.315 max=1.501 hospd=11.5
+aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.91 rol=1.32 drift=0.05 yaw=30 mae=0.314 max=1.334 hospd=12.1
+aggr_1.125 naive_override  fell=17.19 kept=False zmin=0.094 pit=74.29 rol=95.14 drift=7.23 yaw=122 mae=0.405 max=2.127 hospd=21.5
+aggr_1.125 resolved        fell=-     kept=False zmin=0.964 pit=2.12 rol=4.59 drift=3.62 yaw=114 mae=0.355 max=1.575 hospd=11.6
+aggr_1.125 recommended     fell=-     kept=True  zmin=1.012 pit=1.71 rol=1.53 drift=0.07 yaw=19 mae=0.346 max=1.264 hospd=12.4
+aggr_1.25  naive_override  fell=7.95  kept=False zmin=0.089 pit=82.30 rol=153.63 drift=4.65 yaw=462 mae=0.473 max=2.095 hospd=24.0
+aggr_1.25  resolved        fell=-     kept=False zmin=0.945 pit=3.48 rol=4.26 drift=4.19 yaw=52 mae=0.394 max=1.679 hospd=11.0
+aggr_1.25  recommended     fell=-     kept=True  zmin=1.012 pit=1.86 rol=1.41 drift=0.05 yaw=12 mae=0.369 max=1.276 hospd=11.8
+aggr_1.375 naive_override  fell=5.17  kept=False zmin=0.491 pit=46.49 rol=179.90 drift=2.05 yaw=174 mae=0.451 max=2.219 hospd=26.5
+aggr_1.375 resolved        fell=-     kept=False zmin=0.907 pit=3.13 rol=8.51 drift=3.45 yaw=97 mae=0.433 max=1.745 hospd=10.3
+aggr_1.375 recommended     fell=-     kept=True  zmin=1.012 pit=1.96 rol=1.37 drift=0.06 yaw=10 mae=0.408 max=1.316 hospd=11.1
+aggr_1.5   naive_override  fell=5.23  kept=False zmin=0.176 pit=44.89 rol=89.89 drift=1.95 yaw=124 mae=0.551 max=2.435 hospd=28.9
+aggr_1.5   resolved        fell=-     kept=False zmin=0.908 pit=5.39 rol=9.36 drift=3.15 yaw=214 mae=0.480 max=1.906 hospd=9.90
+aggr_1.5   recommended     fell=-     kept=True  zmin=1.012 pit=2.08 rol=1.44 drift=0.06 yaw=12 mae=0.451 max=1.417 hospd=10.4
+aggr_1.625 naive_override  fell=5.14  kept=False zmin=0.222 pit=88.26 rol=135.53 drift=3.41 yaw=94 mae=0.551 max=2.839 hospd=31.1
+aggr_1.625 resolved        fell=8.65  kept=False zmin=0.094 pit=88.77 rol=130.62 drift=3.81 yaw=165 mae=0.518 max=1.986 hospd=9.87
+aggr_1.625 recommended     fell=-     kept=True  zmin=1.011 pit=1.53 rol=1.36 drift=0.06 yaw=17 mae=0.492 max=1.563 hospd=10.2
+aggr_1.75  naive_override  fell=5.060 kept=False zmin=0.079 pit=68.72 rol=91.88 drift=3.17 yaw=159 mae=0.558 max=2.970 hospd=33.4
+aggr_1.75  resolved        fell=9.66  kept=False zmin=0.168 pit=17.93 rol=96.61 drift=2.73 yaw=100 mae=0.553 max=2.093 hospd=9.71
+aggr_1.75  recommended     fell=-     kept=True  zmin=1.011 pit=1.62 rol=1.45 drift=0.08 yaw=17 mae=0.533 max=1.791 hospd=9.70
+aggr_1.875 naive_override  fell=6.12  kept=False zmin=0.098 pit=75.11 rol=76.87 drift=4.36 yaw=427 mae=0.588 max=3.105 hospd=35.5
+aggr_1.875 resolved        fell=6.32  kept=False zmin=0.077 pit=80.38 rol=175.36 drift=2.56 yaw=186 mae=0.582 max=2.504 hospd=10.1
+aggr_1.875 recommended     fell=-     kept=True  zmin=1.010 pit=1.79 rol=1.77 drift=0.07 yaw=32 mae=0.564 max=1.838 hospd=10.1
+aggr_2.0   naive_override  fell=5.23  kept=False zmin=0.227 pit=87.57 rol=170.03 drift=3.18 yaw=258 mae=0.618 max=3.287 hospd=37.5
+aggr_2.0   resolved        fell=9.57  kept=False zmin=0.093 pit=79.48 rol=129.18 drift=2.40 yaw=172 mae=0.624 max=2.143 hospd=10.5
+aggr_2.0   recommended     fell=-     kept=True  zmin=1.010 pit=1.63 rol=1.57 drift=0.08 yaw=16 mae=0.595 max=1.812 hospd=10.4
+aggr_2.125 naive_override  fell=4.560 kept=False zmin=0.094 pit=78.23 rol=94.37 drift=3.64 yaw=208 mae=0.549 max=2.881 hospd=39.4
+aggr_2.125 resolved        fell=7.17  kept=False zmin=0.296 pit=81.64 rol=174.73 drift=2.12 yaw=471 mae=0.634 max=2.208 hospd=10.7
+aggr_2.125 recommended     fell=-     kept=True  zmin=1.010 pit=1.56 rol=1.80 drift=0.08 yaw=14 mae=0.621 max=1.828 hospd=10.6
+aggr_2.25  naive_override  fell=4.26  kept=False zmin=0.389 pit=72.55 rol=179.95 drift=2.88 yaw=271 mae=0.613 max=2.745 hospd=41.4
+aggr_2.25  resolved        fell=9.06  kept=False zmin=0.067 pit=57.46 rol=136.71 drift=4.57 yaw=236 mae=0.655 max=2.341 hospd=10.9
+aggr_2.25  recommended     fell=-     kept=True  zmin=1.011 pit=1.75 rol=1.69 drift=0.08 yaw=12 mae=0.648 max=1.954 hospd=10.8
+aggr_2.375 naive_override  fell=4.11  kept=False zmin=0.073 pit=86.48 rol=179.86 drift=2.58 yaw=344 mae=0.621 max=2.827 hospd=43.3
+aggr_2.375 resolved        fell=8.01  kept=False zmin=0.198 pit=11.76 rol=104.48 drift=3.78 yaw=186 mae=0.686 max=2.389 hospd=11.0
+aggr_2.375 recommended     fell=-     kept=True  zmin=1.011 pit=1.79 rol=1.64 drift=0.08 yaw=11 mae=0.678 max=2.003 hospd=11.0
+aggr_2.5   naive_override  fell=4.18  kept=False zmin=0.155 pit=74.38 rol=178.61 drift=1.42 yaw=156 mae=0.659 max=3.218 hospd=45.4
+aggr_2.5   resolved        fell=8.040 kept=False zmin=0.072 pit=75.14 rol=139.41 drift=2.33 yaw=292 mae=0.705 max=2.482 hospd=11.2
+aggr_2.5   recommended     fell=-     kept=True  zmin=1.011 pit=1.73 rol=1.66 drift=0.08 yaw=13 mae=0.704 max=2.054 hospd=11.0
+aggr_2.625 naive_override  fell=4.23  kept=False zmin=0.245 pit=82.49 rol=171.21 drift=3.42 yaw=252 mae=0.630 max=3.009 hospd=43.7
+aggr_2.625 resolved        fell=6.05  kept=False zmin=0.169 pit=39.37 rol=111.96 drift=1.96 yaw=54 mae=0.734 max=2.416 hospd=11.3
+aggr_2.625 recommended     fell=-     kept=True  zmin=1.012 pit=1.66 rol=1.53 drift=0.07 yaw=10 mae=0.730 max=2.099 hospd=11.0
+aggr_2.75  naive_override  fell=4.520 kept=False zmin=0.089 pit=67.74 rol=99.39 drift=3.89 yaw=111 mae=0.670 max=3.255 hospd=48.5
+aggr_2.75  resolved        fell=7.67  kept=False zmin=0.096 pit=81.08 rol=135.03 drift=2.40 yaw=136 mae=0.790 max=3.120 hospd=11.5
+aggr_2.75  recommended     fell=-     kept=True  zmin=1.012 pit=1.66 rol=1.53 drift=0.06 yaw=10 mae=0.755 max=2.184 hospd=11.1
+aggr_2.875 naive_override  fell=4.42  kept=False zmin=0.087 pit=82.70 rol=109.74 drift=3.29 yaw=241 mae=0.681 max=3.735 hospd=48.5
+aggr_2.875 resolved        fell=9.26  kept=False zmin=0.157 pit=73.76 rol=179.97 drift=5.86 yaw=299 mae=0.780 max=2.778 hospd=11.6
+aggr_2.875 recommended     fell=-     kept=True  zmin=1.012 pit=1.76 rol=1.79 drift=0.07 yaw=15 mae=0.778 max=2.297 hospd=11.2
+aggr_3.0   naive_override  fell=4.26  kept=False zmin=0.113 pit=85.08 rol=89.39 drift=2.39 yaw=149 mae=0.708 max=3.301 hospd=47.4
+aggr_3.0   resolved        fell=13.57 kept=False zmin=0.178 pit=48.02 rol=104.75 drift=2.18 yaw=166 mae=0.813 max=3.012 hospd=11.7
+aggr_3.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.88 rol=2.09 drift=0.06 yaw=13 mae=0.798 max=2.404 hospd=11.5
+=== final_exp2_sweep
+baseline           neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.261 max=0.661 hospd=0.01
+baseline           neutral    naive_override  fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.43 drift=0.02 yaw=1 mae=0.045 max=0.136 hospd=17.6
+baseline           neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.07 rol=0.17 drift=0.01 yaw=1 mae=0.045 max=0.078 hospd=1.17
+baseline           neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.23 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.076 hospd=1.10
+baseline           repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.326 max=0.957 hospd=0.01
+baseline           repo_mock  naive_override  fell=-     kept=True  zmin=1.008 pit=0.78 rol=0.58 drift=0.09 yaw=3 mae=0.049 max=0.151 hospd=22.9
+baseline           repo_mock  resolved        fell=-     kept=True  zmin=1.008 pit=0.61 rol=0.44 drift=0.09 yaw=2 mae=0.048 max=0.110 hospd=1.56
+baseline           repo_mock  recommended     fell=-     kept=True  zmin=1.011 pit=0.37 rol=0.20 drift=0.06 yaw=2 mae=0.048 max=0.107 hospd=1.48
+baseline           punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.01
+baseline           punch_alt  naive_override  fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.54 drift=0.03 yaw=5 mae=0.062 max=0.229 hospd=17.7
+baseline           punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.27 rol=0.60 drift=0.02 yaw=5 mae=0.063 max=0.218 hospd=4.51
+baseline           punch_alt  recommended     fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.35 drift=0.02 yaw=4 mae=0.063 max=0.218 hospd=4.43
+baseline           punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.358 max=1.149 hospd=0.01
+baseline           punch_sym  naive_override  fell=-     kept=True  zmin=1.009 pit=0.44 rol=0.44 drift=0.05 yaw=4 mae=0.082 max=0.271 hospd=17.7
+baseline           punch_sym  resolved        fell=-     kept=True  zmin=1.009 pit=0.40 rol=0.39 drift=0.05 yaw=4 mae=0.082 max=0.280 hospd=5.86
+baseline           punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.63 rol=0.21 drift=0.03 yaw=2 mae=0.081 max=0.269 hospd=5.90
+baseline           turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.01
+baseline           turn_punch naive_override  fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.57 drift=0.03 yaw=6 mae=0.066 max=0.289 hospd=17.7
+baseline           turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.63 drift=0.03 yaw=6 mae=0.068 max=0.301 hospd=4.47
+baseline           turn_punch recommended     fell=-     kept=True  zmin=1.011 pit=0.42 rol=0.35 drift=0.02 yaw=4 mae=0.063 max=0.218 hospd=4.43
+baseline           aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.305 max=0.917 hospd=0.01
+baseline           aggr_0.5   naive_override  fell=-     kept=False zmin=0.991 pit=1.55 rol=1.81 drift=1.24 yaw=21 mae=0.197 max=0.877 hospd=17.7
+baseline           aggr_0.5   resolved        fell=-     kept=False zmin=1.001 pit=1.41 rol=1.94 drift=0.86 yaw=19 mae=0.191 max=0.895 hospd=6.35
+baseline           aggr_0.5   recommended     fell=-     kept=True  zmin=1.011 pit=1.65 rol=1.23 drift=0.05 yaw=11 mae=0.195 max=0.817 hospd=6.56
+baseline           aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.356 max=1.174 hospd=0.01
+baseline           aggr_1.0   naive_override  fell=-     kept=False zmin=0.887 pit=6.39 rol=8.20 drift=2.07 yaw=59 mae=0.372 max=1.888 hospd=18.9
+baseline           aggr_1.0   resolved        fell=-     kept=False zmin=0.982 pit=1.91 rol=3.48 drift=3.98 yaw=56 mae=0.315 max=1.501 hospd=11.5
+baseline           aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.91 rol=1.32 drift=0.05 yaw=30 mae=0.314 max=1.334 hospd=12.1
+latency_4ms        neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.261 max=0.660 hospd=0.02
+latency_4ms        neutral    naive_override  fell=-     kept=True  zmin=1.011 pit=0.50 rol=0.50 drift=0.05 yaw=1 mae=0.050 max=0.255 hospd=19.3
+latency_4ms        neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.06 rol=0.17 drift=0.02 yaw=1 mae=0.045 max=0.082 hospd=1.29
+latency_4ms        neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.24 rol=0.15 drift=0.03 yaw=2 mae=0.045 max=0.079 hospd=1.21
+latency_4ms        repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.326 max=0.957 hospd=0.02
+latency_4ms        repo_mock  naive_override  fell=-     kept=True  zmin=1.006 pit=1.12 rol=0.69 drift=0.11 yaw=2 mae=0.054 max=0.289 hospd=24.8
+latency_4ms        repo_mock  resolved        fell=-     kept=True  zmin=1.008 pit=0.64 rol=0.46 drift=0.09 yaw=2 mae=0.048 max=0.114 hospd=1.71
+latency_4ms        repo_mock  recommended     fell=-     kept=True  zmin=1.011 pit=0.38 rol=0.20 drift=0.07 yaw=2 mae=0.048 max=0.111 hospd=1.62
+latency_4ms        punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.02
+latency_4ms        punch_alt  naive_override  fell=-     kept=True  zmin=1.010 pit=0.48 rol=0.52 drift=0.05 yaw=6 mae=0.068 max=0.405 hospd=19.4
+latency_4ms        punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.31 rol=0.65 drift=0.03 yaw=5 mae=0.066 max=0.275 hospd=4.63
+latency_4ms        punch_alt  recommended     fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.38 drift=0.03 yaw=4 mae=0.066 max=0.272 hospd=4.53
+latency_4ms        punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.357 max=1.149 hospd=0.02
+latency_4ms        punch_sym  naive_override  fell=-     kept=True  zmin=1.009 pit=0.62 rol=0.52 drift=0.16 yaw=3 mae=0.115 max=0.589 hospd=19.4
+latency_4ms        punch_sym  resolved        fell=-     kept=True  zmin=1.009 pit=0.52 rol=0.53 drift=0.28 yaw=4 mae=0.112 max=0.466 hospd=6.63
+latency_4ms        punch_sym  recommended     fell=-     kept=True  zmin=1.010 pit=0.80 rol=0.23 drift=0.03 yaw=3 mae=0.115 max=0.455 hospd=6.64
+latency_4ms        turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.356 max=1.143 hospd=0.02
+latency_4ms        turn_punch naive_override  fell=-     kept=True  zmin=1.010 pit=0.56 rol=0.63 drift=0.05 yaw=7 mae=0.074 max=0.420 hospd=19.4
+latency_4ms        turn_punch resolved        fell=-     kept=True  zmin=1.010 pit=0.53 rol=0.68 drift=0.03 yaw=6 mae=0.074 max=0.331 hospd=4.59
+latency_4ms        turn_punch recommended     fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.38 drift=0.03 yaw=4 mae=0.066 max=0.272 hospd=4.53
+latency_4ms        aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.305 max=0.917 hospd=0.02
+latency_4ms        aggr_0.5   naive_override  fell=-     kept=False zmin=0.991 pit=1.61 rol=2.13 drift=0.92 yaw=11 mae=0.207 max=0.986 hospd=19.4
+latency_4ms        aggr_0.5   resolved        fell=-     kept=False zmin=1.001 pit=1.73 rol=2.44 drift=1.24 yaw=21 mae=0.201 max=0.960 hospd=6.98
+latency_4ms        aggr_0.5   recommended     fell=-     kept=True  zmin=1.011 pit=1.91 rol=1.78 drift=0.06 yaw=20 mae=0.214 max=0.878 hospd=7.13
+latency_4ms        aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.02 yaw=2 mae=0.356 max=1.174 hospd=0.02
+latency_4ms        aggr_1.0   naive_override  fell=8.74  kept=False zmin=0.091 pit=84.97 rol=78.51 drift=2.86 yaw=145 mae=0.445 max=2.164 hospd=19.4
+latency_4ms        aggr_1.0   resolved        fell=7.640 kept=False zmin=0.141 pit=84.39 rol=174.19 drift=4.90 yaw=373 mae=0.399 max=2.672 hospd=13.0
+latency_4ms        aggr_1.0   recommended     fell=-     kept=True  zmin=1.010 pit=2.27 rol=2.57 drift=0.17 yaw=20 mae=0.341 max=1.454 hospd=13.6
+latency_10ms       neutral    policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=0.982 max=3.005 hospd=258.
+latency_10ms       neutral    naive_override  fell=1.36  kept=False zmin=0.491 pit=68.25 rol=175.88 drift=0.52 yaw=424 mae=0.679 max=2.338 hospd=260.
+latency_10ms       neutral    resolved        fell=1.36  kept=False zmin=0.491 pit=49.23 rol=174.71 drift=0.49 yaw=390 mae=0.772 max=2.465 hospd=253.
+latency_10ms       neutral    recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.016 max=2.418 hospd=252.
+latency_10ms       repo_mock  policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=1.009 max=2.993 hospd=258.
+latency_10ms       repo_mock  naive_override  fell=1.36  kept=False zmin=0.491 pit=61.00 rol=173.92 drift=0.57 yaw=404 mae=0.761 max=2.293 hospd=248.
+latency_10ms       repo_mock  resolved        fell=1.36  kept=False zmin=0.491 pit=50.02 rol=174.71 drift=0.49 yaw=390 mae=0.817 max=2.460 hospd=253.
+latency_10ms       repo_mock  recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.065 max=2.409 hospd=252.
+latency_10ms       punch_alt  policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=0.991 max=3.005 hospd=258.
+latency_10ms       punch_alt  naive_override  fell=1.36  kept=False zmin=0.491 pit=69.28 rol=175.87 drift=0.51 yaw=424 mae=0.675 max=2.338 hospd=261.
+latency_10ms       punch_alt  resolved        fell=1.36  kept=False zmin=0.491 pit=49.24 rol=174.71 drift=0.49 yaw=390 mae=0.782 max=2.465 hospd=253.
+latency_10ms       punch_alt  recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.018 max=2.425 hospd=252.
+latency_10ms       punch_sym  policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=1.002 max=3.114 hospd=258.
+latency_10ms       punch_sym  naive_override  fell=1.36  kept=False zmin=0.491 pit=67.27 rol=175.87 drift=0.50 yaw=424 mae=0.734 max=2.340 hospd=262.
+latency_10ms       punch_sym  resolved        fell=1.36  kept=False zmin=0.491 pit=49.42 rol=174.71 drift=0.49 yaw=390 mae=0.800 max=2.468 hospd=253.
+latency_10ms       punch_sym  recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.020 max=2.424 hospd=252.
+latency_10ms       turn_punch policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=0.991 max=3.005 hospd=258.
+latency_10ms       turn_punch naive_override  fell=1.36  kept=False zmin=0.491 pit=69.54 rol=175.87 drift=0.51 yaw=424 mae=0.685 max=2.338 hospd=260.
+latency_10ms       turn_punch resolved        fell=1.36  kept=False zmin=0.491 pit=49.72 rol=174.71 drift=0.49 yaw=390 mae=0.780 max=2.465 hospd=253.
+latency_10ms       turn_punch recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.018 max=2.425 hospd=252.
+latency_10ms       aggr_0.5   policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=0.977 max=2.998 hospd=258.
+latency_10ms       aggr_0.5   naive_override  fell=1.36  kept=False zmin=0.491 pit=69.81 rol=175.89 drift=0.52 yaw=424 mae=0.731 max=2.339 hospd=262.
+latency_10ms       aggr_0.5   resolved        fell=1.36  kept=False zmin=0.491 pit=49.36 rol=174.71 drift=0.49 yaw=390 mae=0.772 max=2.467 hospd=253.
+latency_10ms       aggr_0.5   recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.017 max=2.417 hospd=252.
+latency_10ms       aggr_1.0   policy_only     fell=1.36  kept=False zmin=0.491 pit=48.21 rol=174.58 drift=0.51 yaw=383 mae=0.972 max=2.990 hospd=258.
+latency_10ms       aggr_1.0   naive_override  fell=1.36  kept=False zmin=0.491 pit=69.74 rol=175.90 drift=0.51 yaw=424 mae=0.742 max=2.341 hospd=264.
+latency_10ms       aggr_1.0   resolved        fell=1.36  kept=False zmin=0.491 pit=49.91 rol=174.71 drift=0.49 yaw=390 mae=0.770 max=2.468 hospd=253.
+latency_10ms       aggr_1.0   recommended     fell=1.07  kept=False zmin=0.603 pit=26.84 rol=36.37 drift=0.04 yaw=4 mae=1.019 max=2.416 hospd=252.
+latency_20ms       neutral    policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.571 max=1.428 hospd=299.
+latency_20ms       neutral    naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.49 drift=0.15 yaw=12 mae=0.542 max=1.478 hospd=298.
+latency_20ms       neutral    resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.648 max=1.870 hospd=298.
+latency_20ms       neutral    recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       repo_mock  policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.616 max=1.727 hospd=299.
+latency_20ms       repo_mock  naive_override  fell=1.09  kept=False zmin=0.309 pit=14.96 rol=67.67 drift=0.14 yaw=12 mae=0.586 max=1.400 hospd=298.
+latency_20ms       repo_mock  resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.700 max=1.847 hospd=298.
+latency_20ms       repo_mock  recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       punch_alt  policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.572 max=1.428 hospd=299.
+latency_20ms       punch_alt  naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.49 drift=0.15 yaw=12 mae=0.542 max=1.497 hospd=298.
+latency_20ms       punch_alt  resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.648 max=1.895 hospd=298.
+latency_20ms       punch_alt  recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       punch_sym  policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.575 max=1.436 hospd=299.
+latency_20ms       punch_sym  naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.49 drift=0.15 yaw=12 mae=0.543 max=1.497 hospd=298.
+latency_20ms       punch_sym  resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.649 max=1.893 hospd=298.
+latency_20ms       punch_sym  recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       turn_punch policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.572 max=1.428 hospd=299.
+latency_20ms       turn_punch naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.49 drift=0.15 yaw=12 mae=0.542 max=1.497 hospd=298.
+latency_20ms       turn_punch resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.648 max=1.895 hospd=298.
+latency_20ms       turn_punch recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       aggr_0.5   policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.572 max=1.428 hospd=299.
+latency_20ms       aggr_0.5   naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.50 drift=0.15 yaw=12 mae=0.543 max=1.493 hospd=298.
+latency_20ms       aggr_0.5   resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.647 max=1.882 hospd=298.
+latency_20ms       aggr_0.5   recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_20ms       aggr_1.0   policy_only     fell=1.09  kept=False zmin=0.333 pit=13.35 rol=64.56 drift=0.10 yaw=7 mae=0.572 max=1.428 hospd=299.
+latency_20ms       aggr_1.0   naive_override  fell=1.09  kept=False zmin=0.311 pit=15.37 rol=67.51 drift=0.15 yaw=12 mae=0.543 max=1.508 hospd=298.
+latency_20ms       aggr_1.0   resolved        fell=1.09  kept=False zmin=0.328 pit=13.67 rol=68.14 drift=0.11 yaw=9 mae=0.646 max=1.895 hospd=298.
+latency_20ms       aggr_1.0   recommended     fell=0.98  kept=False zmin=0.176 pit=58.60 rol=171.57 drift=1.63 yaw=123 mae=nan max=nan hospd=-
+latency_30ms       neutral    policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       neutral    naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       neutral    resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       neutral    recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       repo_mock  policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       repo_mock  naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       repo_mock  resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       repo_mock  recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       punch_alt  policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_alt  naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_alt  resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_alt  recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       punch_sym  policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_sym  naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_sym  resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       punch_sym  recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       turn_punch policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       turn_punch naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       turn_punch resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       turn_punch recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       aggr_0.5   policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_0.5   naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_0.5   resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_0.5   recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+latency_30ms       aggr_1.0   policy_only     fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_1.0   naive_override  fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_1.0   resolved        fell=0.36  kept=False zmin=0.411 pit=87.64 rol=179.67 drift=0.84 yaw=620 mae=nan max=nan hospd=-
+latency_30ms       aggr_1.0   recommended     fell=0.49  kept=False zmin=0.465 pit=87.17 rol=173.17 drift=0.72 yaw=188 mae=nan max=nan hospd=-
+friction_low       neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.264 max=0.665 hospd=0.01
+friction_low       neutral    naive_override  fell=-     kept=True  zmin=1.011 pit=0.45 rol=0.36 drift=0.01 yaw=1 mae=0.046 max=0.076 hospd=15.5
+friction_low       neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.12 rol=0.17 drift=0.01 yaw=1 mae=0.045 max=0.074 hospd=1.05
+friction_low       neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.24 rol=0.15 drift=0.02 yaw=2 mae=0.045 max=0.074 hospd=0.99
+friction_low       repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.328 max=0.960 hospd=0.01
+friction_low       repo_mock  naive_override  fell=-     kept=True  zmin=1.009 pit=0.65 rol=0.41 drift=0.07 yaw=2 mae=0.048 max=0.116 hospd=20.9
+friction_low       repo_mock  resolved        fell=-     kept=True  zmin=1.009 pit=0.63 rol=0.40 drift=0.07 yaw=2 mae=0.048 max=0.116 hospd=1.41
+friction_low       repo_mock  recommended     fell=-     kept=True  zmin=1.011 pit=0.38 rol=0.20 drift=0.05 yaw=2 mae=0.048 max=0.113 hospd=1.34
+friction_low       punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.358 max=1.148 hospd=0.01
+friction_low       punch_alt  naive_override  fell=-     kept=True  zmin=1.011 pit=0.45 rol=0.40 drift=0.02 yaw=4 mae=0.060 max=0.221 hospd=15.5
+friction_low       punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.37 rol=0.43 drift=0.02 yaw=4 mae=0.062 max=0.224 hospd=4.29
+friction_low       punch_alt  recommended     fell=-     kept=True  zmin=1.011 pit=0.33 rol=0.29 drift=0.02 yaw=4 mae=0.061 max=0.225 hospd=4.21
+friction_low       punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.360 max=1.153 hospd=0.01
+friction_low       punch_sym  naive_override  fell=-     kept=True  zmin=1.010 pit=0.45 rol=0.37 drift=0.04 yaw=3 mae=0.064 max=0.206 hospd=15.5
+friction_low       punch_sym  resolved        fell=-     kept=True  zmin=1.009 pit=0.36 rol=0.34 drift=0.03 yaw=3 mae=0.066 max=0.217 hospd=5.28
+friction_low       punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.45 rol=0.18 drift=0.02 yaw=2 mae=0.066 max=0.210 hospd=5.27
+friction_low       turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.358 max=1.148 hospd=0.01
+friction_low       turn_punch naive_override  fell=-     kept=True  zmin=1.011 pit=0.52 rol=0.45 drift=0.03 yaw=5 mae=0.062 max=0.247 hospd=15.5
+friction_low       turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.51 rol=0.48 drift=0.03 yaw=5 mae=0.064 max=0.263 hospd=4.23
+friction_low       turn_punch recommended     fell=-     kept=True  zmin=1.011 pit=0.33 rol=0.29 drift=0.02 yaw=4 mae=0.061 max=0.225 hospd=4.21
+friction_low       aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.307 max=0.922 hospd=0.01
+friction_low       aggr_0.5   naive_override  fell=-     kept=False zmin=0.995 pit=1.56 rol=1.33 drift=0.67 yaw=25 mae=0.181 max=0.796 hospd=15.5
+friction_low       aggr_0.5   resolved        fell=-     kept=False zmin=1.001 pit=1.49 rol=1.14 drift=0.62 yaw=12 mae=0.179 max=0.809 hospd=5.29
+friction_low       aggr_0.5   recommended     fell=-     kept=True  zmin=1.012 pit=1.39 rol=0.74 drift=0.03 yaw=2 mae=0.179 max=0.744 hospd=5.43
+friction_low       aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.357 max=1.179 hospd=0.01
+friction_low       aggr_1.0   naive_override  fell=-     kept=False zmin=0.965 pit=4.13 rol=6.05 drift=2.68 yaw=101 mae=0.342 max=1.568 hospd=16.6
+friction_low       aggr_1.0   resolved        fell=-     kept=False zmin=0.975 pit=1.71 rol=2.37 drift=4.04 yaw=38 mae=0.303 max=1.285 hospd=9.23
+friction_low       aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.43 rol=1.02 drift=0.04 yaw=6 mae=0.301 max=1.178 hospd=9.79
+friction_mid       neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.264 max=0.664 hospd=0.01
+friction_mid       neutral    naive_override  fell=-     kept=True  zmin=1.012 pit=0.46 rol=0.30 drift=0.02 yaw=1 mae=0.046 max=0.083 hospd=13.7
+friction_mid       neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.14 rol=0.17 drift=0.02 yaw=1 mae=0.046 max=0.079 hospd=0.95
+friction_mid       neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.26 rol=0.14 drift=0.01 yaw=1 mae=0.045 max=0.079 hospd=0.89
+friction_mid       repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.328 max=0.960 hospd=0.01
+friction_mid       repo_mock  naive_override  fell=-     kept=True  zmin=1.009 pit=0.64 rol=0.42 drift=0.07 yaw=2 mae=0.049 max=0.122 hospd=19.1
+friction_mid       repo_mock  resolved        fell=-     kept=True  zmin=1.009 pit=0.64 rol=0.42 drift=0.07 yaw=2 mae=0.049 max=0.122 hospd=1.29
+friction_mid       repo_mock  recommended     fell=-     kept=True  zmin=1.012 pit=0.42 rol=0.21 drift=0.03 yaw=2 mae=0.049 max=0.120 hospd=1.23
+friction_mid       punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.359 max=1.147 hospd=0.01
+friction_mid       punch_alt  naive_override  fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.32 drift=0.02 yaw=4 mae=0.059 max=0.224 hospd=13.7
+friction_mid       punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.36 rol=0.31 drift=0.02 yaw=4 mae=0.061 max=0.230 hospd=3.99
+friction_mid       punch_alt  recommended     fell=-     kept=True  zmin=1.012 pit=0.27 rol=0.26 drift=0.02 yaw=4 mae=0.060 max=0.234 hospd=3.94
+friction_mid       punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.360 max=1.152 hospd=0.01
+friction_mid       punch_sym  naive_override  fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.32 drift=0.02 yaw=3 mae=0.057 max=0.195 hospd=13.7
+friction_mid       punch_sym  resolved        fell=-     kept=True  zmin=1.010 pit=0.29 rol=0.33 drift=0.02 yaw=3 mae=0.058 max=0.205 hospd=4.95
+friction_mid       punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.32 rol=0.18 drift=0.03 yaw=3 mae=0.058 max=0.201 hospd=4.93
+friction_mid       turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.359 max=1.147 hospd=0.01
+friction_mid       turn_punch naive_override  fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.34 drift=0.02 yaw=5 mae=0.060 max=0.231 hospd=13.7
+friction_mid       turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.38 drift=0.02 yaw=5 mae=0.063 max=0.243 hospd=3.97
+friction_mid       turn_punch recommended     fell=-     kept=True  zmin=1.012 pit=0.27 rol=0.26 drift=0.02 yaw=4 mae=0.060 max=0.234 hospd=3.94
+friction_mid       aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.307 max=0.921 hospd=0.01
+friction_mid       aggr_0.5   naive_override  fell=-     kept=True  zmin=1.007 pit=1.32 rol=0.78 drift=0.12 yaw=12 mae=0.170 max=0.715 hospd=13.7
+friction_mid       aggr_0.5   resolved        fell=-     kept=True  zmin=1.009 pit=1.24 rol=0.65 drift=0.09 yaw=9 mae=0.170 max=0.730 hospd=4.39
+friction_mid       aggr_0.5   recommended     fell=-     kept=True  zmin=1.012 pit=1.15 rol=0.53 drift=0.02 yaw=2 mae=0.167 max=0.654 hospd=4.47
+friction_mid       aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.02 yaw=2 mae=0.358 max=1.177 hospd=0.01
+friction_mid       aggr_1.0   naive_override  fell=-     kept=False zmin=0.969 pit=3.00 rol=3.68 drift=2.61 yaw=132 mae=0.316 max=1.485 hospd=14.4
+friction_mid       aggr_1.0   resolved        fell=-     kept=False zmin=0.978 pit=2.01 rol=2.13 drift=3.71 yaw=29 mae=0.297 max=1.177 hospd=7.50
+friction_mid       aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.18 rol=0.68 drift=0.03 yaw=5 mae=0.296 max=1.058 hospd=7.92
+friction_high      neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.266 max=0.662 hospd=0.02
+friction_high      neutral    naive_override  fell=-     kept=True  zmin=1.012 pit=0.44 rol=0.25 drift=0.03 yaw=1 mae=0.044 max=0.072 hospd=11.0
+friction_high      neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.16 rol=0.21 drift=0.02 yaw=1 mae=0.047 max=0.092 hospd=0.83
+friction_high      neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.25 rol=0.15 drift=0.01 yaw=1 mae=0.046 max=0.092 hospd=0.79
+friction_high      repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.330 max=0.959 hospd=0.02
+friction_high      repo_mock  naive_override  fell=-     kept=True  zmin=1.011 pit=0.69 rol=0.46 drift=0.04 yaw=1 mae=0.053 max=0.133 hospd=15.9
+friction_high      repo_mock  resolved        fell=-     kept=True  zmin=1.011 pit=0.69 rol=0.46 drift=0.04 yaw=1 mae=0.053 max=0.132 hospd=1.15
+friction_high      repo_mock  recommended     fell=-     kept=True  zmin=1.012 pit=0.50 rol=0.20 drift=0.02 yaw=2 mae=0.053 max=0.131 hospd=1.16
+friction_high      punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.361 max=1.144 hospd=0.02
+friction_high      punch_alt  naive_override  fell=-     kept=True  zmin=1.012 pit=0.44 rol=0.25 drift=0.03 yaw=3 mae=0.071 max=0.237 hospd=11.0
+friction_high      punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.29 rol=0.23 drift=0.03 yaw=3 mae=0.074 max=0.245 hospd=3.48
+friction_high      punch_alt  recommended     fell=-     kept=True  zmin=1.012 pit=0.25 rol=0.19 drift=0.04 yaw=4 mae=0.073 max=0.248 hospd=3.46
+friction_high      punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.362 max=1.150 hospd=0.02
+friction_high      punch_sym  naive_override  fell=-     kept=True  zmin=1.011 pit=0.44 rol=0.27 drift=0.04 yaw=3 mae=0.061 max=0.200 hospd=11.0
+friction_high      punch_sym  resolved        fell=-     kept=True  zmin=1.010 pit=0.30 rol=0.32 drift=0.04 yaw=3 mae=0.063 max=0.210 hospd=4.41
+friction_high      punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.50 rol=0.20 drift=0.05 yaw=3 mae=0.062 max=0.208 hospd=4.36
+friction_high      turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.361 max=1.144 hospd=0.02
+friction_high      turn_punch naive_override  fell=-     kept=True  zmin=1.012 pit=0.44 rol=0.25 drift=0.03 yaw=4 mae=0.071 max=0.245 hospd=11.0
+friction_high      turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.41 rol=0.28 drift=0.03 yaw=4 mae=0.074 max=0.255 hospd=3.46
+friction_high      turn_punch recommended     fell=-     kept=True  zmin=1.012 pit=0.25 rol=0.19 drift=0.04 yaw=4 mae=0.073 max=0.248 hospd=3.46
+friction_high      aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.309 max=0.918 hospd=0.02
+friction_high      aggr_0.5   naive_override  fell=-     kept=True  zmin=1.012 pit=0.73 rol=0.30 drift=0.03 yaw=4 mae=0.150 max=0.588 hospd=11.0
+friction_high      aggr_0.5   resolved        fell=-     kept=True  zmin=1.012 pit=0.70 rol=0.33 drift=0.03 yaw=4 mae=0.151 max=0.597 hospd=3.96
+friction_high      aggr_0.5   recommended     fell=-     kept=True  zmin=1.012 pit=0.73 rol=0.33 drift=0.02 yaw=2 mae=0.151 max=0.522 hospd=4.00
+friction_high      aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.13 drift=0.02 yaw=2 mae=0.359 max=1.175 hospd=0.02
+friction_high      aggr_1.0   naive_override  fell=-     kept=False zmin=0.975 pit=2.53 rol=2.74 drift=2.69 yaw=55 mae=0.285 max=1.208 hospd=11.0
+friction_high      aggr_1.0   resolved        fell=-     kept=False zmin=0.991 pit=1.69 rol=1.66 drift=2.37 yaw=35 mae=0.294 max=1.048 hospd=5.84
+friction_high      aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=0.76 rol=0.37 drift=0.02 yaw=4 mae=0.294 max=0.899 hospd=5.94
+combined_mid_10ms  neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.264 max=0.664 hospd=0.02
+combined_mid_10ms  neutral    naive_override  fell=-     kept=True  zmin=1.011 pit=0.58 rol=0.42 drift=0.01 yaw=1 mae=0.046 max=0.078 hospd=16.8
+combined_mid_10ms  neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.13 rol=0.17 drift=0.01 yaw=1 mae=0.046 max=0.079 hospd=1.12
+combined_mid_10ms  neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.26 rol=0.14 drift=0.02 yaw=1 mae=0.045 max=0.079 hospd=1.07
+combined_mid_10ms  repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.328 max=0.959 hospd=0.02
+combined_mid_10ms  repo_mock  naive_override  fell=-     kept=True  zmin=1.009 pit=0.71 rol=0.42 drift=0.07 yaw=2 mae=0.049 max=0.124 hospd=23.0
+combined_mid_10ms  repo_mock  resolved        fell=-     kept=True  zmin=1.009 pit=0.66 rol=0.41 drift=0.08 yaw=2 mae=0.049 max=0.122 hospd=1.52
+combined_mid_10ms  repo_mock  recommended     fell=-     kept=True  zmin=1.012 pit=0.42 rol=0.21 drift=0.04 yaw=2 mae=0.049 max=0.120 hospd=1.48
+combined_mid_10ms  punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.358 max=1.147 hospd=0.02
+combined_mid_10ms  punch_alt  naive_override  fell=-     kept=True  zmin=1.011 pit=0.58 rol=0.43 drift=0.02 yaw=4 mae=0.068 max=0.244 hospd=16.8
+combined_mid_10ms  punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.40 rol=0.40 drift=0.02 yaw=4 mae=0.071 max=0.248 hospd=4.70
+combined_mid_10ms  punch_alt  recommended     fell=-     kept=True  zmin=1.012 pit=0.34 rol=0.26 drift=0.02 yaw=4 mae=0.070 max=0.253 hospd=4.65
+combined_mid_10ms  punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.360 max=1.152 hospd=0.02
+combined_mid_10ms  punch_sym  naive_override  fell=-     kept=True  zmin=1.010 pit=0.58 rol=0.43 drift=0.03 yaw=3 mae=0.073 max=0.239 hospd=16.8
+combined_mid_10ms  punch_sym  resolved        fell=-     kept=True  zmin=1.009 pit=0.39 rol=0.35 drift=0.03 yaw=3 mae=0.074 max=0.262 hospd=5.83
+combined_mid_10ms  punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.48 rol=0.18 drift=0.02 yaw=3 mae=0.075 max=0.253 hospd=5.82
+combined_mid_10ms  turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.358 max=1.147 hospd=0.02
+combined_mid_10ms  turn_punch naive_override  fell=-     kept=True  zmin=1.011 pit=0.58 rol=0.44 drift=0.02 yaw=5 mae=0.071 max=0.277 hospd=16.8
+combined_mid_10ms  turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.55 rol=0.45 drift=0.02 yaw=5 mae=0.073 max=0.281 hospd=4.64
+combined_mid_10ms  turn_punch recommended     fell=-     kept=True  zmin=1.012 pit=0.34 rol=0.26 drift=0.02 yaw=4 mae=0.070 max=0.253 hospd=4.65
+combined_mid_10ms  aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.307 max=0.920 hospd=0.02
+combined_mid_10ms  aggr_0.5   naive_override  fell=-     kept=False zmin=1.000 pit=1.51 rol=1.89 drift=1.54 yaw=21 mae=0.189 max=0.861 hospd=16.8
+combined_mid_10ms  aggr_0.5   resolved        fell=-     kept=False zmin=0.993 pit=1.42 rol=1.94 drift=1.32 yaw=16 mae=0.187 max=0.874 hospd=4.98
+combined_mid_10ms  aggr_0.5   recommended     fell=-     kept=True  zmin=1.012 pit=1.67 rol=1.04 drift=0.05 yaw=13 mae=0.188 max=0.811 hospd=5.08
+combined_mid_10ms  aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.357 max=1.177 hospd=0.02
+combined_mid_10ms  aggr_1.0   naive_override  fell=-     kept=False zmin=0.966 pit=5.94 rol=5.66 drift=2.55 yaw=42 mae=0.377 max=1.792 hospd=16.8
+combined_mid_10ms  aggr_1.0   resolved        fell=-     kept=False zmin=0.984 pit=1.89 rol=3.07 drift=2.47 yaw=62 mae=0.327 max=1.428 hospd=8.84
+combined_mid_10ms  aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=1.98 rol=1.29 drift=0.05 yaw=20 mae=0.322 max=1.275 hospd=9.50
+combined_mid_20ms  neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.264 max=0.664 hospd=0.03
+combined_mid_20ms  neutral    naive_override  fell=4.07  kept=False zmin=0.072 pit=72.65 rol=178.31 drift=1.22 yaw=193 mae=0.529 max=1.811 hospd=54.5
+combined_mid_20ms  neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.12 rol=0.16 drift=0.01 yaw=1 mae=0.046 max=0.077 hospd=1.39
+combined_mid_20ms  neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.26 rol=0.15 drift=0.03 yaw=1 mae=0.045 max=0.079 hospd=1.34
+combined_mid_20ms  repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.327 max=0.959 hospd=0.03
+combined_mid_20ms  repo_mock  naive_override  fell=4.01  kept=False zmin=0.192 pit=29.99 rol=122.38 drift=0.28 yaw=68 mae=0.488 max=1.834 hospd=54.4
+combined_mid_20ms  repo_mock  resolved        fell=-     kept=True  zmin=1.009 pit=0.73 rol=0.40 drift=0.08 yaw=2 mae=0.049 max=0.129 hospd=1.87
+combined_mid_20ms  repo_mock  recommended     fell=-     kept=True  zmin=1.012 pit=0.42 rol=0.22 drift=0.05 yaw=2 mae=0.049 max=0.128 hospd=1.85
+combined_mid_20ms  punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.358 max=1.146 hospd=0.03
+combined_mid_20ms  punch_alt  naive_override  fell=3.77  kept=False zmin=0.089 pit=86.88 rol=174.34 drift=0.47 yaw=150 mae=0.472 max=2.066 hospd=53.6
+combined_mid_20ms  punch_alt  resolved        fell=5.12  kept=False zmin=0.093 pit=83.85 rol=89.93 drift=0.61 yaw=145 mae=0.313 max=1.843 hospd=6.11
+combined_mid_20ms  punch_alt  recommended     fell=6.53  kept=False zmin=0.088 pit=67.94 rol=96.11 drift=2.38 yaw=151 mae=0.341 max=1.692 hospd=6.15
+combined_mid_20ms  punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.359 max=1.152 hospd=0.03
+combined_mid_20ms  punch_sym  naive_override  fell=3.83  kept=False zmin=0.122 pit=49.77 rol=93.73 drift=0.37 yaw=87 mae=0.480 max=1.867 hospd=55.7
+combined_mid_20ms  punch_sym  resolved        fell=5.23  kept=False zmin=0.092 pit=81.44 rol=112.52 drift=0.91 yaw=103 mae=0.456 max=1.831 hospd=6.75
+combined_mid_20ms  punch_sym  recommended     fell=5.55  kept=False zmin=0.197 pit=29.68 rol=93.43 drift=0.23 yaw=116 mae=0.384 max=1.584 hospd=6.89
+combined_mid_20ms  turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.358 max=1.146 hospd=0.03
+combined_mid_20ms  turn_punch naive_override  fell=4.020 kept=False zmin=0.083 pit=82.95 rol=118.51 drift=1.24 yaw=168 mae=0.536 max=2.230 hospd=54.3
+combined_mid_20ms  turn_punch resolved        fell=5.39  kept=False zmin=0.207 pit=35.65 rol=111.07 drift=0.70 yaw=128 mae=0.356 max=1.704 hospd=5.86
+combined_mid_20ms  turn_punch recommended     fell=6.53  kept=False zmin=0.088 pit=67.94 rol=96.11 drift=2.38 yaw=151 mae=0.341 max=1.692 hospd=6.15
+combined_mid_20ms  aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.307 max=0.920 hospd=0.03
+combined_mid_20ms  aggr_0.5   naive_override  fell=4.48  kept=False zmin=0.148 pit=87.43 rol=158.29 drift=0.96 yaw=344 mae=0.665 max=2.517 hospd=59.6
+combined_mid_20ms  aggr_0.5   resolved        fell=4.68  kept=False zmin=0.120 pit=62.46 rol=170.35 drift=0.84 yaw=179 mae=0.480 max=1.775 hospd=5.31
+combined_mid_20ms  aggr_0.5   recommended     fell=4.99  kept=False zmin=0.192 pit=30.67 rol=101.51 drift=0.95 yaw=113 mae=0.461 max=1.843 hospd=5.50
+combined_mid_20ms  aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.14 drift=0.01 yaw=2 mae=0.357 max=1.177 hospd=0.03
+combined_mid_20ms  aggr_1.0   naive_override  fell=4.33  kept=False zmin=0.162 pit=80.72 rol=176.82 drift=1.25 yaw=350 mae=0.610 max=2.918 hospd=54.0
+combined_mid_20ms  aggr_1.0   resolved        fell=4.560 kept=False zmin=0.077 pit=85.59 rol=171.34 drift=1.42 yaw=281 mae=0.499 max=1.926 hospd=8.86
+combined_mid_20ms  aggr_1.0   recommended     fell=4.99  kept=False zmin=0.109 pit=79.62 rol=179.67 drift=2.05 yaw=290 mae=0.514 max=2.314 hospd=9.26
+combined_mid_30ms  neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.263 max=0.663 hospd=0.03
+combined_mid_30ms  neutral    naive_override  fell=2.99  kept=False zmin=0.231 pit=84.56 rol=178.94 drift=0.56 yaw=161 mae=0.782 max=3.417 hospd=85.6
+combined_mid_30ms  neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.12 rol=0.17 drift=0.02 yaw=1 mae=0.045 max=0.078 hospd=1.74
+combined_mid_30ms  neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.26 rol=0.16 drift=0.04 yaw=1 mae=0.045 max=0.075 hospd=1.67
+combined_mid_30ms  repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.327 max=0.959 hospd=0.03
+combined_mid_30ms  repo_mock  naive_override  fell=2.83  kept=False zmin=0.376 pit=81.03 rol=179.34 drift=1.40 yaw=182 mae=1.141 max=3.448 hospd=82.4
+combined_mid_30ms  repo_mock  resolved        fell=8.0   kept=False zmin=0.275 pit=71.33 rol=112.43 drift=2.26 yaw=350 mae=0.291 max=3.109 hospd=2.35
+combined_mid_30ms  repo_mock  recommended     fell=4.71  kept=False zmin=0.085 pit=87.33 rol=165.25 drift=0.41 yaw=442 mae=0.475 max=3.600 hospd=2.74
+combined_mid_30ms  punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.358 max=1.145 hospd=0.03
+combined_mid_30ms  punch_alt  naive_override  fell=3.0   kept=False zmin=0.326 pit=80.78 rol=179.54 drift=0.57 yaw=277 mae=0.868 max=3.555 hospd=91.1
+combined_mid_30ms  punch_alt  resolved        fell=3.65  kept=False zmin=0.315 pit=74.91 rol=179.85 drift=0.69 yaw=222 mae=0.765 max=2.407 hospd=7.35
+combined_mid_30ms  punch_alt  recommended     fell=3.66  kept=False zmin=0.285 pit=81.66 rol=162.02 drift=0.94 yaw=120 mae=0.888 max=3.061 hospd=8.65
+combined_mid_30ms  punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.359 max=1.151 hospd=0.03
+combined_mid_30ms  punch_sym  naive_override  fell=3.0   kept=False zmin=0.080 pit=78.42 rol=176.56 drift=1.08 yaw=216 mae=0.661 max=2.219 hospd=86.2
+combined_mid_30ms  punch_sym  resolved        fell=3.98  kept=False zmin=0.148 pit=70.05 rol=150.78 drift=0.59 yaw=66 mae=0.739 max=2.757 hospd=6.53
+combined_mid_30ms  punch_sym  recommended     fell=4.07  kept=False zmin=0.078 pit=86.60 rol=117.61 drift=0.51 yaw=163 mae=0.778 max=3.124 hospd=7.51
+combined_mid_30ms  turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.358 max=1.145 hospd=0.03
+combined_mid_30ms  turn_punch naive_override  fell=3.010 kept=False zmin=0.205 pit=83.92 rol=104.88 drift=0.90 yaw=439 mae=0.828 max=3.073 hospd=113.
+combined_mid_30ms  turn_punch resolved        fell=3.59  kept=False zmin=0.337 pit=71.86 rol=179.86 drift=0.53 yaw=245 mae=0.761 max=2.509 hospd=8.80
+combined_mid_30ms  turn_punch recommended     fell=3.66  kept=False zmin=0.285 pit=81.66 rol=162.02 drift=0.94 yaw=120 mae=0.888 max=3.061 hospd=8.65
+combined_mid_30ms  aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.306 max=0.919 hospd=0.03
+combined_mid_30ms  aggr_0.5   naive_override  fell=2.94  kept=False zmin=0.470 pit=75.59 rol=176.64 drift=1.97 yaw=315 mae=0.816 max=3.117 hospd=85.7
+combined_mid_30ms  aggr_0.5   resolved        fell=3.56  kept=False zmin=0.070 pit=80.97 rol=178.25 drift=0.82 yaw=398 mae=0.800 max=2.820 hospd=8.60
+combined_mid_30ms  aggr_0.5   recommended     fell=3.5   kept=False zmin=0.466 pit=80.20 rol=177.06 drift=0.53 yaw=220 mae=0.903 max=3.050 hospd=11.1
+combined_mid_30ms  aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.19 rol=0.14 drift=0.02 yaw=2 mae=0.357 max=1.176 hospd=0.03
+combined_mid_30ms  aggr_1.0   naive_override  fell=2.93  kept=False zmin=0.119 pit=86.38 rol=174.22 drift=0.76 yaw=337 mae=0.936 max=2.576 hospd=86.7
+combined_mid_30ms  aggr_1.0   resolved        fell=3.42  kept=False zmin=0.336 pit=72.41 rol=144.03 drift=0.64 yaw=159 mae=0.812 max=3.690 hospd=12.0
+combined_mid_30ms  aggr_1.0   recommended     fell=3.42  kept=False zmin=0.129 pit=87.76 rol=152.95 drift=0.52 yaw=390 mae=0.784 max=2.410 hospd=14.6
+combined_high_20ms neutral    policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.265 max=0.663 hospd=0.02
+combined_high_20ms neutral    naive_override  fell=-     kept=True  zmin=1.011 pit=0.72 rol=0.41 drift=0.02 yaw=1 mae=0.043 max=0.072 hospd=15.3
+combined_high_20ms neutral    resolved        fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.19 drift=0.01 yaw=1 mae=0.047 max=0.091 hospd=1.08
+combined_high_20ms neutral    recommended     fell=-     kept=True  zmin=1.012 pit=0.28 rol=0.15 drift=0.01 yaw=1 mae=0.046 max=0.092 hospd=1.05
+combined_high_20ms repo_mock  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.329 max=0.959 hospd=0.02
+combined_high_20ms repo_mock  naive_override  fell=-     kept=True  zmin=1.010 pit=0.90 rol=0.46 drift=0.06 yaw=2 mae=0.053 max=0.135 hospd=21.6
+combined_high_20ms repo_mock  resolved        fell=-     kept=True  zmin=1.010 pit=0.69 rol=0.45 drift=0.06 yaw=1 mae=0.053 max=0.133 hospd=1.50
+combined_high_20ms repo_mock  recommended     fell=-     kept=True  zmin=1.012 pit=0.51 rol=0.20 drift=0.02 yaw=2 mae=0.053 max=0.132 hospd=1.48
+combined_high_20ms punch_alt  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.360 max=1.145 hospd=0.02
+combined_high_20ms punch_alt  naive_override  fell=-     kept=True  zmin=1.011 pit=0.73 rol=0.43 drift=0.01 yaw=4 mae=0.079 max=0.271 hospd=15.3
+combined_high_20ms punch_alt  resolved        fell=-     kept=True  zmin=1.011 pit=0.40 rol=0.30 drift=0.02 yaw=5 mae=0.082 max=0.291 hospd=4.72
+combined_high_20ms punch_alt  recommended     fell=-     kept=True  zmin=1.012 pit=0.32 rol=0.23 drift=0.02 yaw=5 mae=0.081 max=0.288 hospd=4.73
+combined_high_20ms punch_sym  policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.361 max=1.151 hospd=0.02
+combined_high_20ms punch_sym  naive_override  fell=-     kept=True  zmin=1.011 pit=0.73 rol=0.43 drift=0.02 yaw=3 mae=0.072 max=0.263 hospd=15.3
+combined_high_20ms punch_sym  resolved        fell=-     kept=True  zmin=1.009 pit=0.44 rol=0.40 drift=0.03 yaw=3 mae=0.074 max=0.282 hospd=5.84
+combined_high_20ms punch_sym  recommended     fell=-     kept=True  zmin=1.011 pit=0.46 rol=0.25 drift=0.03 yaw=3 mae=0.074 max=0.281 hospd=5.76
+combined_high_20ms turn_punch policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.360 max=1.145 hospd=0.02
+combined_high_20ms turn_punch naive_override  fell=-     kept=True  zmin=1.011 pit=0.73 rol=0.43 drift=0.02 yaw=5 mae=0.081 max=0.277 hospd=15.3
+combined_high_20ms turn_punch resolved        fell=-     kept=True  zmin=1.011 pit=0.55 rol=0.41 drift=0.02 yaw=5 mae=0.083 max=0.300 hospd=4.64
+combined_high_20ms turn_punch recommended     fell=-     kept=True  zmin=1.012 pit=0.32 rol=0.23 drift=0.02 yaw=5 mae=0.081 max=0.288 hospd=4.73
+combined_high_20ms aggr_0.5   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.308 max=0.919 hospd=0.02
+combined_high_20ms aggr_0.5   naive_override  fell=5.32  kept=False zmin=0.104 pit=85.79 rol=176.51 drift=0.63 yaw=189 mae=0.208 max=1.394 hospd=15.3
+combined_high_20ms aggr_0.5   resolved        fell=6.34  kept=False zmin=0.092 pit=70.04 rol=98.19 drift=1.68 yaw=163 mae=0.244 max=0.961 hospd=4.93
+combined_high_20ms aggr_0.5   recommended     fell=-     kept=True  zmin=1.012 pit=1.63 rol=0.93 drift=0.02 yaw=4 mae=0.189 max=0.773 hospd=5.05
+combined_high_20ms aggr_1.0   policy_only     fell=-     kept=True  zmin=1.012 pit=0.15 rol=0.13 drift=0.01 yaw=2 mae=0.358 max=1.176 hospd=0.02
+combined_high_20ms aggr_1.0   naive_override  fell=6.66  kept=False zmin=0.107 pit=69.26 rol=100.15 drift=1.01 yaw=238 mae=0.398 max=1.853 hospd=15.3
+combined_high_20ms aggr_1.0   resolved        fell=5.44  kept=False zmin=0.092 pit=80.70 rol=84.11 drift=0.80 yaw=185 mae=0.367 max=1.878 hospd=8.03
+combined_high_20ms aggr_1.0   recommended     fell=-     kept=True  zmin=1.012 pit=2.01 rol=1.29 drift=0.05 yaw=21 mae=0.336 max=1.208 hospd=7.88
