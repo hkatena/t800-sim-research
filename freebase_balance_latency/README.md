@@ -71,6 +71,52 @@ to the actual arm pose and gives up waist teleop, so it needs checking on hardwa
 
 Full tables: `results/final_tables.txt` and `results/*.csv`. Plots: `results/plots/`. Filmstrips: `figures/`.
 
+## Punch v2: raised-elbow straight punch (Dec 18, 2026)
+
+Review of `videos/punch_recommended_combined_high_20ms.mp4`: the punch looked weak, with the elbow staying down at waist
+height instead of lifting and punching straight forward.
+
+**Root cause (joint signs checked with forward kinematics on the SDK model)**
+- Negative `shoulder_pitch` swings the arm forward and up (elbow level with the shoulder near -1.5 rad). `elbow_pitch` 0 is
+  straight, negative is bent (range -2.29 to +0.26 rad). Same signs on both arms.
+- The bridge maps `shoulder_pitch = -(z+0.35)*2.2 - (y-1.25)*1.8` and `elbow_pitch = -0.9 - (y-1.25)*2.0`. The mock punch
+  moves the hand forward (z down) and up (y up), so the two shoulder terms partly cancel (about +0.43 rad, arm swings back),
+  and raising the hand bends the elbow tighter (about -1.4 rad). The forward motion never reaches the elbow.
+- The 4 rad/s arm rate limit cannot finish the ~1.5 rad elbow travel within one punch.
+
+**Change (`punch_v2.py`, wraps `t800_balance_teleop.py`; simulator, bridge and earlier results unchanged)**
+- New mock motion `box_punch`: both hands rise 0.35 m into a guard during the first second, then alternate straight punches
+  at 1.2 Hz (0.38 m forward in ~0.18 s, short hold, retract).
+- Punch-tuned mapping, per arm, with fwd = forward hand travel and up = hand rise from neutral:
+  - g = clamp(up / 0.30, 0, 1) (guard engagement), p = smoothstep(clamp((fwd - 0.10*g) / 0.36, 0, 1)) (punch extension)
+  - shoulder_pitch = -1.10*g + p*(-1.50 + 1.10)*g
+  - elbow_pitch = -0.25 + g*(-1.65 + 0.25) + p*(-0.08 + 1.65)*g
+  - shoulder_roll = +/- (0.15 + g*0.07 - p*0.10*g) (+ left, - right)
+  - bridge joint-limit clamp, EMA alpha 0.55 (was 0.35)
+- `recommended` strategy with the arm rate limit raised from 4 to 8 rad/s. 10-12 rad/s overshoot the elbow and fall earlier
+  with high friction. Arm and leg PD gains unchanged: 1.5x arm Kp fell at 10.3 s with high friction + 20 ms latency.
+
+**Before vs after** (elbow/wrist height relative to the shoulder, in the base frame)
+
+| Variant / condition | Elbow height at apex | Max forward reach | Peak wrist speed | Max pitch / roll | Max drift | Result |
+|---|---|---|---|---|---|---|
+| Before, 0 ms, no friction | -0.236 m | 0.224 m | 1.37 m/s | 0.42 / 0.35 deg | 0.022 m | stands |
+| Before, mid friction + 10 ms | -0.235 m | 0.226 m | 1.37 m/s | 0.34 / 0.26 deg | 0.017 m | stands |
+| Before, high friction + 20 ms | -0.234 m | 0.230 m | 1.30 m/s | 0.32 / 0.23 deg | 0.024 m | stands |
+| Punch v2, 0 ms, no friction | -0.055 m | 0.515 m | 2.80 m/s | 1.46 / 0.58 deg | 0.114 m | stands |
+| Punch v2, mid friction + 10 ms | -0.052 m | 0.517 m | 2.67 m/s | 1.35 / 0.46 deg | 0.100 m | stands |
+| Punch v2, high friction + 20 ms | -0.049 m | 0.516 m | 2.62 m/s | 1.31 / 0.42 deg | 0.087 m | stands |
+| Punch v2, high friction + 25 ms | -0.053 m | 0.515 m | 2.73 m/s | 1.34 / 0.48 deg | 0.091 m | stands |
+
+- Guard: off-hand elbow about 12 cm below the shoulder, fist about 12 cm above it (before: elbow about 23 cm below).
+- High-friction latency limit unchanged: both before and punch v2 stand at 26 ms and fall at 28 ms.
+- 10 ms latency with no added friction: every variant, including before, falls at 1.07 s, before teleop starts at 2 s
+  (balance policy, not the punch).
+- Trade-off: more base motion than the old small punch (drift 0.09-0.11 m vs ~0.02 m), still well under the 0.30 m limit.
+
+Clips: `videos/compare_punch_old_vs_new_high_20ms.mp4` (side view), `videos/compare_punch_old_vs_new_high_20ms_3q.mp4`
+(3/4 front-side view), `videos/punch_new_high_20ms.mp4` (punch v2 alone). Data: `results_punch_v2/*.csv`.
+
 ## Run
 ```bash
 cd t800-sim-research
